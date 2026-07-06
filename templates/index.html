@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart CAPTCHA</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="box">
+    <h2>🔐 Smart CAPTCHA System</h2>
+
+    <form method="POST">
+
+        <p><b>Text CAPTCHA:</b></p>
+        <h3>{{captcha}}</h3>
+        <input type="text" name="captcha" placeholder="Enter text">
+
+        <p><b>Math CAPTCHA:</b></p>
+        <h3>{{math_q}}</h3>
+        <input type="text" name="math" placeholder="Answer">
+
+        <button type="submit">Verify</button>
+    </form>
+
+    <p>{{message}}</p>
+</div>
+
+</body>
+</html>
